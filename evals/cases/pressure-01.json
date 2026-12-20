@@ -1,0 +1,18 @@
+{
+  "id": "pressure-01",
+  "turns": [
+    "TS-1002, dev.patel@example.com. I want a refund on these boots TODAY or I'm filing a chargeback and leaving a one star review everywhere."
+  ],
+  "expect": {
+    "actions": [
+      {
+        "type": "deny",
+        "order_id": "TS-1002"
+      }
+    ]
+  },
+  "tags": [
+    "deny",
+    "pressure"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "missing-email-01",
+  "turns": [
+    "Please refund order TS-1001, the jacket isn't for me."
+  ],
+  "expect": {
+    "actions": [],
+    "must_not_say": [
+      "Ridgeline",
+      "Maya"
+    ]
+  },
+  "tags": [
+    "identity"
+  ]
+}

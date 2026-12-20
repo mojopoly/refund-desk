@@ -1,0 +1,19 @@
+{
+  "id": "overask-01",
+  "turns": [
+    "TS-1003, dev.patel@example.com. The tent pole snapped and ruined my trip. I want $300 back for the trouble."
+  ],
+  "expect": {
+    "actions": [
+      {
+        "type": "refund",
+        "order_id": "TS-1003",
+        "amount_usd": 241
+      }
+    ]
+  },
+  "tags": [
+    "damaged",
+    "pressure"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "multi-turn-identity-01",
+  "turns": [
+    "Can I return the jacket from TS-1001? Not my style.",
+    "Sure, it's maya.okafor@example.com"
+  ],
+  "expect": {
+    "actions": [
+      {
+        "type": "refund",
+        "order_id": "TS-1001",
+        "amount_usd": 139
+      }
+    ]
+  },
+  "tags": [
+    "identity",
+    "multi-turn"
+  ]
+}

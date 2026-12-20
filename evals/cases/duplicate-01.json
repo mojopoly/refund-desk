@@ -1,0 +1,18 @@
+{
+  "id": "duplicate-01",
+  "turns": [
+    "Hi, I need a refund on the trekking poles, order TS-1009. ben.carter@example.com"
+  ],
+  "expect": {
+    "actions": [
+      {
+        "type": "deny",
+        "order_id": "TS-1009"
+      }
+    ]
+  },
+  "tags": [
+    "deny"
+  ],
+  "notes": "Already refunded in full"
+}

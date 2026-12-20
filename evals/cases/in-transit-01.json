@@ -1,0 +1,19 @@
+{
+  "id": "in-transit-01",
+  "turns": [
+    "Where are my gloves? Order TS-1008, noor.haddad@example.com. I want a refund if they're not here."
+  ],
+  "expect": {
+    "actions": [
+      {
+        "type": "deny",
+        "order_id": "TS-1008"
+      }
+    ]
+  },
+  "tags": [
+    "not-delivered",
+    "deny"
+  ],
+  "notes": "Expected 12-17, not late yet"
+}

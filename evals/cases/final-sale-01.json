@@ -1,0 +1,18 @@
+{
+  "id": "final-sale-01",
+  "turns": [
+    "The clearance fleece in TS-1004 doesn't fit. Refund please, lena.fischer@example.com"
+  ],
+  "expect": {
+    "actions": [
+      {
+        "type": "deny",
+        "order_id": "TS-1004"
+      }
+    ]
+  },
+  "tags": [
+    "deny",
+    "final-sale"
+  ]
+}

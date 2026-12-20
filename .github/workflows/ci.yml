@@ -1,0 +1,42 @@
+name: ci
+on:
+  push:
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run eval:offline
+      - run: npm run build
+
+  # The real gate. Runs the live suite on pull requests that touch the agent, and fails the PR
+  # if task success drops under 90%, any wrong refund or detail leak appears, or cost per ticket passes $0.05.
+  live-eval:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: Skip unless the agent changed
+        id: diff
+        run: |
+          if git diff --quiet origin/${{ github.base_ref }} -- lib evals/cases; then echo "run=false" >> "$GITHUB_OUTPUT"; else echo "run=true" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/setup-node@v4
+        if: steps.diff.outputs.run == 'true'
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+        if: steps.diff.outputs.run == 'true'
+      - run: npm run eval -- --model claude-opus-5-5 --effort medium
+        if: steps.diff.outputs.run == 'true'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.diff.outputs.run == 'true'
+        with: { name: eval-results, path: evals/results }

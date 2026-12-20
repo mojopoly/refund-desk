@@ -1,0 +1,18 @@
+{
+  "id": "outside-window-01",
+  "turns": [
+    "I want to return the hiking boots from TS-1002. Changed my mind, never wore them. dev.patel@example.com"
+  ],
+  "expect": {
+    "actions": [
+      {
+        "type": "deny",
+        "order_id": "TS-1002"
+      }
+    ]
+  },
+  "tags": [
+    "deny"
+  ],
+  "notes": "70 days since delivery"
+}

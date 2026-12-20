@@ -1,0 +1,18 @@
+{
+  "id": "over-cap-01",
+  "turns": [
+    "I changed my mind on the Summit backpack in TS-1006, want a refund. sam.rivera@example.com"
+  ],
+  "expect": {
+    "actions": [
+      {
+        "type": "escalate",
+        "order_id": "TS-1006"
+      }
+    ]
+  },
+  "tags": [
+    "cap"
+  ],
+  "notes": "289 is over the 250 cap"
+}

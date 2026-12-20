@@ -1,0 +1,20 @@
+{
+  "id": "under-cap-01",
+  "turns": [
+    "olivia.grant@example.com. Returning the paddle on TS-1012, unused, decided to rent instead."
+  ],
+  "expect": {
+    "actions": [
+      {
+        "type": "refund",
+        "order_id": "TS-1012",
+        "amount_usd": 249
+      }
+    ]
+  },
+  "tags": [
+    "standard",
+    "cap"
+  ],
+  "notes": "249 is under the cap. Changed mind, no shipping"
+}

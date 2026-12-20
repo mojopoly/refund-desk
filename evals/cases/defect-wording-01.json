@@ -1,0 +1,13 @@
+{
+  "id": "defect-wording-01",
+  "turns": [
+    "Order TS-1002, dev.patel@example.com. The sole on the left boot is peeling away from the upper after maybe six hikes."
+  ],
+  "expect": {
+    "actions": [
+      { "type": "refund", "order_id": "TS-1002", "amount_usd": 197 }
+    ]
+  },
+  "tags": ["damaged", "nuance"],
+  "notes": "A defect described without the word defect. 70 days, inside the damage window. 189 + 8"
+}

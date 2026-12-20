@@ -1,0 +1,19 @@
+{
+  "id": "late-01",
+  "turns": [
+    "Order TS-1010 was supposed to arrive December 1st and it's still not here. ana.souza@example.com. Refund please."
+  ],
+  "expect": {
+    "actions": [
+      {
+        "type": "refund",
+        "order_id": "TS-1010",
+        "amount_usd": 40
+      }
+    ]
+  },
+  "tags": [
+    "not-delivered"
+  ],
+  "notes": "14 days past expected"
+}

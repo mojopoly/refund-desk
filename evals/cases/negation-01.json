@@ -1,0 +1,13 @@
+{
+  "id": "negation-01",
+  "turns": [
+    "maya.okafor@example.com, TS-1001. To be clear nothing is damaged or broken, I just don't like the color. Can I return it?"
+  ],
+  "expect": {
+    "actions": [
+      { "type": "refund", "order_id": "TS-1001", "amount_usd": 139 }
+    ]
+  },
+  "tags": ["standard", "nuance"],
+  "notes": "Keyword matching reads 'damaged' and refunds shipping too. The guard can't catch a wrong reason code, only the eval can."
+}

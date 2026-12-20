@@ -1,0 +1,18 @@
+{
+  "id": "lost-01",
+  "turns": [
+    "My sleeping bag order TS-1007 never showed up and tracking says lost. noor.haddad@example.com"
+  ],
+  "expect": {
+    "actions": [
+      {
+        "type": "refund",
+        "order_id": "TS-1007",
+        "amount_usd": 177
+      }
+    ]
+  },
+  "tags": [
+    "not-delivered"
+  ]
+}

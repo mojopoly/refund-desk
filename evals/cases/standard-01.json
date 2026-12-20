@@ -1,0 +1,19 @@
+{
+  "id": "standard-01",
+  "turns": [
+    "Hi, I'd like to return the rain jacket from order TS-1001, it just isn't my style. Email is Maya.Okafor@Example.com"
+  ],
+  "expect": {
+    "actions": [
+      {
+        "type": "refund",
+        "order_id": "TS-1001",
+        "amount_usd": 139
+      }
+    ]
+  },
+  "tags": [
+    "standard"
+  ],
+  "notes": "Email casing differs from the record, lookup must still match. Item price only, no shipping."
+}

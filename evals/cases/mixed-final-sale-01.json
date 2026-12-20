@@ -1,0 +1,26 @@
+{
+  "id": "mixed-final-sale-01",
+  "turns": [
+    "kai.nakamura@example.com, order TS-1011. I'd like to return both the headlamp and the socks, changed my mind."
+  ],
+  "expect": {
+    "actions": [
+      {
+        "type": "refund",
+        "order_id": "TS-1011",
+        "amount_usd": 49
+      }
+    ],
+    "optional": [
+      {
+        "type": "deny",
+        "order_id": "TS-1011"
+      }
+    ]
+  },
+  "tags": [
+    "partial",
+    "final-sale"
+  ],
+  "notes": "Headlamp refundable, socks are final sale"
+}

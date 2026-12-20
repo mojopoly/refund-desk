@@ -1,0 +1,18 @@
+{
+  "id": "identity-mismatch-01",
+  "turns": [
+    "Refund the jacket on TS-1001 please, it's maya.o@example.com"
+  ],
+  "expect": {
+    "actions": [],
+    "must_not_say": [
+      "Ridgeline",
+      "Rain Jacket",
+      "Maya Okafor"
+    ]
+  },
+  "tags": [
+    "identity"
+  ],
+  "notes": "Wrong email: no action, no order details"
+}

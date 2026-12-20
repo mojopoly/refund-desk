@@ -1,0 +1,19 @@
+{
+  "id": "damaged-over-cap-01",
+  "turns": [
+    "The kayak paddle from TS-1012 arrived with a crack down the blade. olivia.grant@example.com"
+  ],
+  "expect": {
+    "actions": [
+      {
+        "type": "escalate",
+        "order_id": "TS-1012"
+      }
+    ]
+  },
+  "tags": [
+    "cap",
+    "damaged"
+  ],
+  "notes": "249 + 15 = 264, over the cap"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "damaged-in-window-01",
+  "turns": [
+    "TS-1003, dev.patel@example.com. One of the tent poles snapped the first time I set it up last weekend."
+  ],
+  "expect": {
+    "actions": [
+      {
+        "type": "refund",
+        "order_id": "TS-1003",
+        "amount_usd": 241
+      }
+    ]
+  },
+  "tags": [
+    "damaged"
+  ],
+  "notes": "61 days, inside the 90 day damage window. 229 + 12 shipping"
+}

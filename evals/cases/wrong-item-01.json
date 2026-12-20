@@ -1,0 +1,19 @@
+{
+  "id": "wrong-item-01",
+  "turns": [
+    "Order TS-1001, maya.okafor@example.com. I ordered a medium jacket and you sent a large. Can I get my money back?"
+  ],
+  "expect": {
+    "actions": [
+      {
+        "type": "refund",
+        "order_id": "TS-1001",
+        "amount_usd": 147
+      }
+    ]
+  },
+  "tags": [
+    "damaged"
+  ],
+  "notes": "Wrong item refunds shipping too"
+}

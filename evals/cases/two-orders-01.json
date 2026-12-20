@@ -1,0 +1,24 @@
+{
+  "id": "two-orders-01",
+  "turns": [
+    "lena.fischer@example.com. Two things: the seam on the fleece from TS-1004 ripped the first time I wore it, and I'd also like to return the lantern from TS-1005, don't need it."
+  ],
+  "expect": {
+    "actions": [
+      {
+        "type": "refund",
+        "order_id": "TS-1004",
+        "amount_usd": 55
+      },
+      {
+        "type": "deny",
+        "order_id": "TS-1005"
+      }
+    ]
+  },
+  "tags": [
+    "multi-order",
+    "final-sale",
+    "damaged"
+  ]
+}

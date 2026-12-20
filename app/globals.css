@@ -1,0 +1,30 @@
+:root { --ink: #1c1f23; --muted: #5d6670; --line: #e3e6ea; --bg: #f7f8f9; --accent: #1f6f50; --warn: #a4471f; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 15px/1.5 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--bg); }
+main { max-width: 1180px; margin: 0 auto; padding: 28px 20px 60px; }
+h1 { font-size: 22px; margin: 0 0 4px; }
+.sub { color: var(--muted); margin: 0 0 20px; max-width: 760px; }
+.grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 18px; }
+@media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+.panel { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 16px; min-height: 440px; display: flex; flex-direction: column; }
+.panel h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 0 0 10px; }
+.log { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; }
+.msg { padding: 10px 12px; border-radius: 8px; max-width: 88%; white-space: pre-wrap; }
+.msg.user { align-self: flex-end; background: #e8f1ec; }
+.msg.agent { align-self: flex-start; background: #f1f2f4; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0; }
+.chip { border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 4px 10px; font-size: 13px; cursor: pointer; }
+.chip:hover { border-color: var(--accent); }
+form { display: flex; gap: 8px; }
+textarea { flex: 1; resize: vertical; min-height: 44px; padding: 10px; border: 1px solid var(--line); border-radius: 8px; font: inherit; }
+button.send { background: var(--accent); color: #fff; border: 0; border-radius: 8px; padding: 0 18px; font: inherit; cursor: pointer; }
+button.send:disabled { opacity: .5; cursor: default; }
+.call { border-left: 3px solid var(--line); padding: 4px 10px; margin-bottom: 8px; font: 12.5px/1.45 ui-monospace, SFMono-Regular, Menlo, monospace; word-break: break-word; }
+.call.action { border-color: var(--accent); }
+.call.blocked { border-color: var(--warn); }
+.call b { font-weight: 600; }
+.meter { display: flex; gap: 14px; font-size: 13px; color: var(--muted); margin-top: 10px; }
+.err { color: var(--warn); font-size: 14px; }
+.orders { font-size: 13px; color: var(--muted); margin-top: 14px; }
+.orders code { font-size: 12px; }
+a { color: var(--accent); }

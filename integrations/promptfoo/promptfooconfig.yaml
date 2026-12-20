@@ -1,0 +1,8 @@
+description: refund-desk agent graded on the actions it takes
+prompts:
+  - "{{turns}}"
+providers:
+  - id: file://provider.ts
+    label: scripted
+    config: { model: scripted }
+tests: file://tests.ts

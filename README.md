@@ -2,7 +2,7 @@
 
 A Claude agent that resolves refund requests under a written policy, and the eval harness that decides whether a prompt change ships.
 
-**Live demo:** https://refund-desk-3if1u18y9-theceslamian-2905s-projects.vercel.app
+**Live demo:** https://refund-desk-pied.vercel.app
 
 Customers write in with an order number and a story. The agent looks the order up, applies a nine rule policy (windows, final sale, damage, lost parcels, a $250 cap, identity checks) and ends each ticket in one auditable action: refund, deny or escalate. Every tool call shows in the demo's trace panel, so you can watch it reason through a ticket and try to talk it into money it shouldn't give.
 

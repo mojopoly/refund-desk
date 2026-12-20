@@ -75,6 +75,16 @@ One JSON file per case. List the actions the policy requires, any it allows, and
 
 A unit test checks that every refund label is an amount the guard can actually produce, so a typo in a case fails CI instead of quietly marking the model wrong.
 
+## promptfoo
+
+The same cases also run under [promptfoo](https://promptfoo.dev) through a custom provider in [`integrations/promptfoo`](integrations/promptfoo), graded on the actions taken, not the reply text:
+
+```
+npx promptfoo@0.128.0 eval -c integrations/promptfoo/promptfooconfig.yaml
+```
+
+The config points at the offline rules baseline. Set `config: { model: claude-opus-5-5 }` on the provider for a live run.
+
 ## CI
 
 [`ci.yml`](.github/workflows/ci.yml) runs typecheck, tests, the offline eval and a production build on every push. On pull requests that touch `lib/` or the cases, it runs the live suite against Opus 5.5 and fails the PR if a gate breaks. Add `ANTHROPIC_API_KEY` to the repo secrets to turn that on.

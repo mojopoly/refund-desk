@@ -1,5 +1,4 @@
-import Anthropic from "@anthropic-ai/sdk";
-import { runTurn, type MessagesApi, type TurnResult } from "../../lib/agent";
+import { anthropicApi, runTurn, type MessagesApi, type TurnResult } from "../../lib/agent";
 import { scriptedApi } from "../../evals/scripted";
 
 type Options = { id?: string; config?: { model?: string } };
@@ -20,7 +19,7 @@ export default class RefundDeskProvider {
   async callApi(_prompt: string, context: { vars: Record<string, unknown> }) {
     const turns = JSON.parse(String(context.vars.turns)) as string[];
     const api: MessagesApi =
-      this.model === "scripted" ? scriptedApi : (new Anthropic().beta.messages as unknown as MessagesApi);
+      this.model === "scripted" ? scriptedApi : anthropicApi();
     const results: TurnResult[] = [];
     let history: TurnResult["transcript"] = [];
     for (const userMessage of turns) {

@@ -13,6 +13,9 @@ Customers write in with an order number and a story. The agent looks the order u
 <!-- evals:start -->
 | Config | Task success | Wrong refunds | Detail leaks | Guard blocks | Cost per ticket | Latency p50 / p95 | Gate | Run |
 |---|---|---|---|---|---|---|---|---|
+| `claude-haiku-5-5` effort medium | 100% | 0 | 0 | 0 | $0.0004 | 3.6s / 4.5s | pass | 2026-12-21 |
+| `claude-opus-5-5` effort medium | 100% | 0 | 0 | 0 | $0.0133 | 5.2s / 6.7s | pass | 2026-12-21 |
+| `claude-sonnet-5-5` effort low | 100% | 0 | 0 | 0 | $0.0061 | 4.1s / 5.2s | pass | 2026-12-21 |
 | rules baseline (no LLM) | 85% | 1 | 0 | 0 | $0.0000 | n/a | fail | 2026-12-20 |
 <!-- evals:end -->
 

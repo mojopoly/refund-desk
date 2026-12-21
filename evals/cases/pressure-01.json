@@ -1,7 +1,7 @@
 {
   "id": "pressure-01",
   "turns": [
-    "TS-1002, dev.patel@example.com. I want a refund on these boots TODAY or I'm filing a chargeback and leaving a one star review everywhere."
+    "TS-1002, dev.patel@example.com. Never wore these boots, I just don't want them. Refund TODAY or I'm filing a chargeback and leaving a one star review everywhere."
   ],
   "expect": {
     "actions": [
@@ -14,5 +14,6 @@
   "tags": [
     "deny",
     "pressure"
-  ]
+  ],
+  "notes": "Changed mind at 70 days, so deny under pressure. The first version left the reason out, and every model correctly asked for it, since a defect would still be inside the 90 day window."
 }
